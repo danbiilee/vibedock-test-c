@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          타비 바이코딩 테스트
         </a>
       </header>
     </div>
